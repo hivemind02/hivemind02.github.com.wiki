@@ -1,1 +1,2 @@
 * [Things That Cannot Change](http://android-developers.blogspot.kr/2011/06/things-that-cannot-change.html)
+* [Android의 이미지로딩 라이브러리](http://d2.naver.com/helloworld/429368)
