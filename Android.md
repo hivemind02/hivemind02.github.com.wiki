@@ -1,0 +1,1 @@
+* [Things That Cannot Change](http://android-developers.blogspot.kr/2011/06/things-that-cannot-change.html)
