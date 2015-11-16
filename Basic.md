@@ -1,1 +1,1 @@
-[THE FLOATING-POINT GUIDE](http://floating-point-gui.de/)
+* [THE FLOATING-POINT GUIDE](http:/* /floating-point-gui.de/)
