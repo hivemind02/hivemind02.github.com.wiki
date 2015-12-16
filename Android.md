@@ -7,6 +7,7 @@
 ### fragment
 * [Fragment Transactions Reference](http://daniel-codes.blogspot.kr/2012/06/fragment-transactions-reference.html)
 * [Fragment Transactions & Activity State Loss](http://www.androiddesignpatterns.com/2013/08/fragment-transaction-commit-state-loss.html)
+* [activity#alwaysRetainTaskState](http://developer.android.com/intl/ko/guide/topics/manifest/activity-element.html#always)
 
 ### open gl
 * [Game Performance: Vertex Array Objects](http://android-developers.blogspot.kr/2015/10/game-performance-vertex-array-objects.html)
