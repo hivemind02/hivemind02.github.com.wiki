@@ -4,6 +4,7 @@
 * [How Android Draws Views](http://developer.android.com/intl/ko/guide/topics/ui/how-android-draws.html)
 * [Developing for Android](https://medium.com/google-developers/developing-for-android-introduction-5345b451567c#.liodfwiah)
 * [Material Design Guideline](https://www.google.com/design/spec/material-design/introduction.html)
+* [android best practice](https://github.com/futurice/android-best-practices)
 
 ### fragment
 * [Fragment Transactions Reference](http://daniel-codes.blogspot.kr/2012/06/fragment-transactions-reference.html)
