@@ -10,5 +10,8 @@
 * [Fragment Transactions & Activity State Loss](http://www.androiddesignpatterns.com/2013/08/fragment-transaction-commit-state-loss.html)
 * [activity#alwaysRetainTaskState](http://developer.android.com/intl/ko/guide/topics/manifest/activity-element.html#always)
 
+### network
+* [volley 설명](https://gist.github.com/benelog/5981448)
+
 ### open gl
 * [Game Performance: Vertex Array Objects](http://android-developers.blogspot.kr/2015/10/game-performance-vertex-array-objects.html)
