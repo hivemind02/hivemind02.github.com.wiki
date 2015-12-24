@@ -10,6 +10,7 @@
 * [Fragment Transactions Reference](http://daniel-codes.blogspot.kr/2012/06/fragment-transactions-reference.html)
 * [Fragment Transactions & Activity State Loss](http://www.androiddesignpatterns.com/2013/08/fragment-transaction-commit-state-loss.html)
 * [activity#alwaysRetainTaskState](http://developer.android.com/intl/ko/guide/topics/manifest/activity-element.html#always)
+* [Android's matryoshka problem](http://delyan.me/android-s-matryoshka-problem/)
 
 ### network
 * [volley 설명](https://gist.github.com/benelog/5981448)
