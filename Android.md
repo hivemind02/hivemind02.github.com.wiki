@@ -11,6 +11,7 @@
 * [Fragment Transactions & Activity State Loss](http://www.androiddesignpatterns.com/2013/08/fragment-transaction-commit-state-loss.html)
 * [activity#alwaysRetainTaskState](http://developer.android.com/intl/ko/guide/topics/manifest/activity-element.html#always)
 * [Android's matryoshka problem](http://delyan.me/android-s-matryoshka-problem/)
+* [Android. Support library. Nested fragments and startActivityForResult()](http://blog.shamanland.com/2014/01/nested-fragments-for-result.html)
 
 ### network
 * [volley 설명](https://gist.github.com/benelog/5981448)
