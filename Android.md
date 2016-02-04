@@ -6,6 +6,9 @@
 * [Material Design Guideline](https://www.google.com/design/spec/material-design/introduction.html)
 * [android best practice](https://github.com/futurice/android-best-practices)
 
+### Tasks and statck
+* [Tasks and statck](http://developer.android.com/guide/components/tasks-and-back-stack.html)
+
 ### fragment
 * [Fragment Transactions Reference](http://daniel-codes.blogspot.kr/2012/06/fragment-transactions-reference.html)
 * [Fragment Transactions & Activity State Loss](http://www.androiddesignpatterns.com/2013/08/fragment-transaction-commit-state-loss.html)
