@@ -24,6 +24,9 @@
 * [Game Performance: Vertex Array Objects](http://android-developers.blogspot.kr/2015/10/game-performance-vertex-array-objects.html)
 
 ### view
+#### coordinator layout
 * [NESTED SCROLLING WITH COORDINATORLAYOUT ON ANDROID](https://lab.getbase.com/nested-scrolling-with-coordinatorlayout-on-android/)
 * [Intercepting everything with CoordinatorLayout Behaviors](https://medium.com/google-developers/intercepting-everything-with-coordinatorlayout-behaviors-8c6adc140c26#.bs50ytexl)
 * [Android Devloper: Using Touch Gestures](http://developer.android.com/training/gestures/index.html)
+* [Codepath: Handling Scrolls with CoordinatorLayout](https://github.com/codepath/android_guides/wiki/Handling-Scrolls-with-CoordinatorLayout)
+ * [issues: Handling Scrolls with CoordinatorLayout #80](https://github.com/codepath/android_guides/issues/80)
