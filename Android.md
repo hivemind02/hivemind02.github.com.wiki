@@ -21,3 +21,8 @@
 
 ### open gl
 * [Game Performance: Vertex Array Objects](http://android-developers.blogspot.kr/2015/10/game-performance-vertex-array-objects.html)
+
+### view
+* [NESTED SCROLLING WITH COORDINATORLAYOUT ON ANDROID](https://lab.getbase.com/nested-scrolling-with-coordinatorlayout-on-android/)
+* [Intercepting everything with CoordinatorLayout Behaviors](https://medium.com/google-developers/intercepting-everything-with-coordinatorlayout-behaviors-8c6adc140c26#.bs50ytexl)
+* [Android Devloper: Using Touch Gestures](http://developer.android.com/training/gestures/index.html)
