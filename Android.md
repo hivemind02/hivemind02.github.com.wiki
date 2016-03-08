@@ -8,6 +8,7 @@
 
 ### Tasks and statck
 * [Tasks and statck](http://developer.android.com/guide/components/tasks-and-back-stack.html)
+* [CodePath Android Cliffnotes](https://github.com/codepath/android_guides/wiki)
 
 ### fragment
 * [Fragment Transactions Reference](http://daniel-codes.blogspot.kr/2012/06/fragment-transactions-reference.html)
