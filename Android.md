@@ -24,7 +24,7 @@
 * [Game Performance: Vertex Array Objects](http://android-developers.blogspot.kr/2015/10/game-performance-vertex-array-objects.html)
 
 ### view
-* http://www.kmshack.kr/2014/10/android-recyclerview/
+* [Android RecyclerView 사용하기](http://www.kmshack.kr/2014/10/android-recyclerview/)
 
 #### coordinator layout
 * [NESTED SCROLLING WITH COORDINATORLAYOUT ON ANDROID](https://lab.getbase.com/nested-scrolling-with-coordinatorlayout-on-android/)
