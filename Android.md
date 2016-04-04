@@ -25,6 +25,7 @@
 
 ### view
 * [Android RecyclerView 사용하기](http://www.kmshack.kr/2014/10/android-recyclerview/)
+* [Data binding](https://developer.android.com/tools/data-binding/guide.html)
 
 #### coordinator layout
 * [NESTED SCROLLING WITH COORDINATORLAYOUT ON ANDROID](https://lab.getbase.com/nested-scrolling-with-coordinatorlayout-on-android/)
