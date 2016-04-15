@@ -1,3 +1,7 @@
+### C++
+- [Cplusplus_Today.pdf](https://www.jetbrains.com/cpp-today-oreilly/books/Cplusplus_Today.pdf)
+- [hash-table-benchmarks](http://incise.org/hash-table-benchmarks.html)
+
 ### C
 - [How to C in 2016](https://matt.sh/howto-c)
   * [A critique of "How to C in 2016" by Matt](https://github.com/Keith-S-Thompson/how-to-c-response)
