@@ -1,5 +1,5 @@
 ### C++
-- [Cplusplus_Today.pdf](https://www.jetbrains.com/cpp-today-oreilly/books/Cplusplus_Today.pdf)
+- [Cplusplus_Today.pdf](https://resources.jetbrains.com/assets/products/cpp/books/Cplusplus_Today.pdf)
 - [hash-table-benchmarks](http://incise.org/hash-table-benchmarks.html)
 
 ### C
