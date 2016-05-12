@@ -3,6 +3,7 @@
 - [hash-table-benchmarks](http://incise.org/hash-table-benchmarks.html)
 - [declarators](http://en.cppreference.com/w/cpp/language/declarations#Declarators)
 - [function declarations](http://en.cppreference.com/w/cpp/language/function)
+- [C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
 
 ### C
 - [How to C in 2016](https://matt.sh/howto-c)
