@@ -8,3 +8,6 @@
 ### Android-cmake
 - https://github.com/taka-no-me/android-cmake
 - [pull request - Added libc++_shared support #69](https://github.com/taka-no-me/android-cmake/pull/69)
+
+### youtube
+- https://www.youtube.com/watch?v=TqjtN8NGtl4
