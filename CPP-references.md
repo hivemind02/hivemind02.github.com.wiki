@@ -6,3 +6,4 @@
 #### implicit conversion
 - http://en.cppreference.com/w/cpp/language/implicit_conversion
 - http://en.cppreference.com/w/cpp/language/cast_operator
+- https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md#c164-avoid-conversion-operators
