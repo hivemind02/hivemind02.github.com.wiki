@@ -1,0 +1,1 @@
+http://android-developers.blogspot.kr/2011/11/jni-local-reference-changes-in-ics.html
