@@ -5,6 +5,7 @@
 * [Developing for Android](https://medium.com/google-developers/developing-for-android-introduction-5345b451567c#.liodfwiah)
 * [Material Design Guideline](https://www.google.com/design/spec/material-design/introduction.html)
 * [android best practice](https://github.com/futurice/android-best-practices)
+* android-testing-templates(https://github.com/googlesamples/android-testing-templates)
 
 ### Tasks and statck
 * [Tasks and statck](http://developer.android.com/guide/components/tasks-and-back-stack.html)
