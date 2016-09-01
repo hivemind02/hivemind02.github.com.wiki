@@ -11,3 +11,6 @@
 
 ### youtube
 - https://www.youtube.com/watch?v=TqjtN8NGtl4
+
+### slides
+- http://thetoeb.de/2016/08/30/modern-cmake-presentation/
