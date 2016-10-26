@@ -18,6 +18,10 @@
 * [Android's matryoshka problem](http://delyan.me/android-s-matryoshka-problem/)
 * [Android. Support library. Nested fragments and startActivityForResult()](http://blog.shamanland.com/2014/01/nested-fragments-for-result.html)
 
+### Flow & Mortar
+* [Advocating Against Android Fragments](https://medium.com/square-corner-blog/advocating-against-android-fragments-81fd0b462c97#.tkeo803e4)
+* http://stackoverflow.com/questions/31021429/what-is-the-prefered-way-to-save-restore-screen-state-with-flow-mortar-dagge/31279239#31279239
+
 ### network
 * [volley 설명](https://gist.github.com/benelog/5981448)
 
