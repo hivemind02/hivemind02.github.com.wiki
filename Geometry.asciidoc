@@ -1,2 +1,0 @@
-### Data
-* https://github.com/mapbox/vector-tile-spec[mapbox-vector-tile]
