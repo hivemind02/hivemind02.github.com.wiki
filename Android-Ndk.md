@@ -4,3 +4,7 @@
 
 ### Build 
 - LD 옵션(http://sourceware.org/binutils/docs-2.23.1/ld/Options.html#Options)
+
+### JNI
+- http://docs.oracle.com/javase/8/docs/technotes/guides/jni/spec/functions.html#PushLocalFrame
+- http://docs.oracle.com/javase/8/docs/technotes/guides/jni/spec/functions.html#DeleteLocalRef
