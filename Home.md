@@ -6,3 +6,4 @@ Welcome to the hivemind02.github.com wiki!
 
 ### Resources
 - [CodePath Android Cliffnotes](https://guides.codepath.com/android/)
+- [JNI Spec](http://docs.oracle.com/javase/8/docs/technotes/guides/jni/spec/jniTOC.html)
