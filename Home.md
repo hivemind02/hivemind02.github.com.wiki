@@ -2,8 +2,16 @@ Welcome to the hivemind02.github.com wiki!
 
 ### Reading Lists
 - [Android RecyclerView 요약](http://yobi.navercorp.com/Ping_Pong/Dap_Android/post/4)
-
+- [Modern Android: Ditching Activities and Fragments](https://realm.io/news/sf-fabien-davos-modern-android-ditching-activities-fragments/)
+- [Introduction to the Android Graphics Pipeline](https://mathias-garbe.de/files/introduction-android-graphics.pdf)
+- [Android SearchView 사용하기](http://iw90.tistory.com/222)
+- [Android High Performance Programming](https://drive.google.com/open?id=0Bx_cuvDBM6UXZjhOMXMwM1Zackk)
+- [Hidden Markov Map Matching Through Noise and Sparseness](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/map-matching-ACM-GIS-camera-ready.pdf)
 
 ### Resources
+- [droidkaigi](https://droidkaigi.github.io/2016/timetable.html)
+- [Android-CleanArchitecture](https://github.com/android10/Android-CleanArchitecture)
+- [Tech Talk About C++ and C](http://www.comeaucomputing.com/techtalk/)
+- https://oss.navercorp.com/hyunwoo-p/ReactiveProgrammingWithRxJava/blob/master/README.md
 - [CodePath Android Cliffnotes](https://guides.codepath.com/android/)
 - [JNI Spec](http://docs.oracle.com/javase/8/docs/technotes/guides/jni/spec/jniTOC.html)
