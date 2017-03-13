@@ -7,6 +7,7 @@ Welcome to the hivemind02.github.com wiki!
 - [Android SearchView 사용하기](http://iw90.tistory.com/222)
 - [Android High Performance Programming](https://drive.google.com/open?id=0Bx_cuvDBM6UXZjhOMXMwM1Zackk)
 - [Hidden Markov Map Matching Through Noise and Sparseness](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/map-matching-ACM-GIS-camera-ready.pdf)
+- http://stackoverflow.com/questions/1134579/smooth-gps-data
 
 ### Resources
 - [droidkaigi](https://droidkaigi.github.io/2016/timetable.html)
