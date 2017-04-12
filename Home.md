@@ -13,6 +13,7 @@ Welcome to the hivemind02.github.com wiki!
 ### navercorp
 - http://yobi.navercorp.com/Ping_Pong/dcap_android/post/17
 - [Android RecyclerView 요약](http://yobi.navercorp.com/Ping_Pong/Dap_Android/post/4)
+- http://yobi.navercorp.com/Ping_Pong/dcap_android/post/23
 
 ### Resources
 - [droidkaigi](https://droidkaigi.github.io/2016/timetable.html)
