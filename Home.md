@@ -3,6 +3,7 @@ Welcome to the hivemind02.github.com wiki!
 ### Reading Lists
 
 - [Modern Android: Ditching Activities and Fragments](https://realm.io/news/sf-fabien-davos-modern-android-ditching-activities-fragments/)
+- [MVC vs. MVP vs. MVVM on Android](https://realm.io/news/eric-maxwell-mvc-mvp-and-mvvm-on-android/)
 - [Introduction to the Android Graphics Pipeline](https://mathias-garbe.de/files/introduction-android-graphics.pdf)
 - [Android SearchView 사용하기](http://iw90.tistory.com/222)
 - [Android High Performance Programming](https://drive.google.com/open?id=0Bx_cuvDBM6UXZjhOMXMwM1Zackk)
