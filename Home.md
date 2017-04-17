@@ -13,11 +13,12 @@ Welcome to the hivemind02.github.com wiki!
 ### navercorp
 - http://yobi.navercorp.com/Ping_Pong/dcap_android/post/17
 - [Android RecyclerView 요약](http://yobi.navercorp.com/Ping_Pong/Dap_Android/post/4)
-- http://yobi.navercorp.com/Ping_Pong/dcap_android/post/23
+- [yobi: Fragment with Multiple BackStack](http://yobi.navercorp.com/Ping_Pong/dcap_android/post/23)
 
 ### Resources
+- [github: android-architecture](https://github.com/googlesamples/android-architecture)
 - [droidkaigi](https://droidkaigi.github.io/2016/timetable.html)
-- [Android-CleanArchitecture](https://github.com/android10/Android-CleanArchitecture)
+- [github: Android-CleanArchitecture](https://github.com/android10/Android-CleanArchitecture)
 - [Tech Talk About C++ and C](http://www.comeaucomputing.com/techtalk/)
 - https://oss.navercorp.com/hyunwoo-p/ReactiveProgrammingWithRxJava/blob/master/README.md
 - [CodePath Android Cliffnotes](https://guides.codepath.com/android/)
