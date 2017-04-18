@@ -12,9 +12,10 @@ Welcome to the hivemind02.github.com wiki!
 
 
 ### navercorp
-- http://yobi.navercorp.com/Ping_Pong/dcap_android/post/17
+- [Kaleido 플랫폼 소개](http://yobi.navercorp.com/Ping_Pong/dcap_android/post/17)
 - [Android RecyclerView 요약](http://yobi.navercorp.com/Ping_Pong/Dap_Android/post/4)
-- [yobi: Fragment with Multiple BackStack](http://yobi.navercorp.com/Ping_Pong/dcap_android/post/23)
+- [Fragment with Multiple BackStack](http://yobi.navercorp.com/Ping_Pong/dcap_android/post/23)
+- [Dagger2 살펴보기](http://yobi.navercorp.com/Ping_Pong/dcap_android/post/26)
 
 ### Resources
 - [github: android-architecture](https://github.com/googlesamples/android-architecture)
