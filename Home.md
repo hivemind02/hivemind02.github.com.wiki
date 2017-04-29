@@ -18,6 +18,7 @@ Welcome to the hivemind02.github.com wiki!
 - [Dagger2 살펴보기](http://yobi.navercorp.com/Ping_Pong/dcap_android/post/26)
 
 ### Resources
+- https://medium.com/google-developers
 - [github: android-architecture](https://github.com/googlesamples/android-architecture)
 - [droidkaigi](https://droidkaigi.github.io/2016/timetable.html)
 - [github: Android-CleanArchitecture](https://github.com/android10/Android-CleanArchitecture)
