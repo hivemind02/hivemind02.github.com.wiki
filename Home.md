@@ -16,6 +16,7 @@ Welcome to the hivemind02.github.com wiki!
 - [Android RecyclerView 요약](http://yobi.navercorp.com/Ping_Pong/Dap_Android/post/4)
 - [Fragment with Multiple BackStack](http://yobi.navercorp.com/Ping_Pong/dcap_android/post/23)
 - [Dagger2 살펴보기](http://yobi.navercorp.com/Ping_Pong/dcap_android/post/26)
+- [https://oss.navercorp.com/hyunwoo-p/ReactiveProgrammingWithRxJava/blob/master/README.md](Reactive Programming With RxJava)
 
 ### Resources
 - https://medium.com/google-developers
@@ -23,7 +24,6 @@ Welcome to the hivemind02.github.com wiki!
 - [droidkaigi](https://droidkaigi.github.io/2016/timetable.html)
 - [github: Android-CleanArchitecture](https://github.com/android10/Android-CleanArchitecture)
 - [Tech Talk About C++ and C](http://www.comeaucomputing.com/techtalk/)
-- https://oss.navercorp.com/hyunwoo-p/ReactiveProgrammingWithRxJava/blob/master/README.md
 - [CodePath Android Cliffnotes](https://guides.codepath.com/android/)
 - [JNI Spec](http://docs.oracle.com/javase/8/docs/technotes/guides/jni/spec/jniTOC.html)
 - [Realm News](https://realm.io/news/tags/android/)
