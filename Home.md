@@ -16,7 +16,7 @@ Welcome to the hivemind02.github.com wiki!
 - [Android RecyclerView 요약](http://yobi.navercorp.com/Ping_Pong/Dap_Android/post/4)
 - [Fragment with Multiple BackStack](http://yobi.navercorp.com/Ping_Pong/dcap_android/post/23)
 - [Dagger2 살펴보기](http://yobi.navercorp.com/Ping_Pong/dcap_android/post/26)
-- [https://oss.navercorp.com/hyunwoo-p/ReactiveProgrammingWithRxJava/blob/master/README.md](Reactive Programming With RxJava)
+- [Reactive Programming With RxJava](https://oss.navercorp.com/hyunwoo-p/ReactiveProgrammingWithRxJava/blob/master/README.md)
 
 ### Resources
 - https://medium.com/google-developers
