@@ -3,6 +3,7 @@ Welcome to the hivemind02.github.com wiki!
 ### Resources
 - [CodePath Android Cliffnotes](https://guides.codepath.com/android/)
 - https://medium.com/google-developers
+- [github: android-architecture-components](https://github.com/googlesamples/android-architecture-components)
 - [github: android-architecture](https://github.com/googlesamples/android-architecture)
 - [droidkaigi](https://droidkaigi.github.io/2016/timetable.html)
 - [github: Android-CleanArchitecture](https://github.com/android10/Android-CleanArchitecture)
