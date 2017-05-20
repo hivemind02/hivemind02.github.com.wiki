@@ -10,6 +10,7 @@ Welcome to the hivemind02.github.com wiki!
 - [Tech Talk About C++ and C](http://www.comeaucomputing.com/techtalk/)
 - [JNI Spec](http://docs.oracle.com/javase/8/docs/technotes/guides/jni/spec/jniTOC.html)
 - [Realm News](https://realm.io/news/tags/android/)
+- [Android Build DSL](http://google.github.io/android-gradle-dsl/current/index.html)
 
 ### Reading Lists
 
