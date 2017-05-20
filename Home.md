@@ -11,6 +11,7 @@ Welcome to the hivemind02.github.com wiki!
 - [JNI Spec](http://docs.oracle.com/javase/8/docs/technotes/guides/jni/spec/jniTOC.html)
 - [Realm News](https://realm.io/news/tags/android/)
 - [Android Build DSL](http://google.github.io/android-gradle-dsl/current/index.html)
+- [android: Configure Your Build](https://developer.android.com/studio/build/index.html)
 
 ### Reading Lists
 
