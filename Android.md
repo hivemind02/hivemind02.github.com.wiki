@@ -40,8 +40,8 @@
 * [Codepath: Handling Scrolls with CoordinatorLayout](https://github.com/codepath/android_guides/wiki/Handling-Scrolls-with-CoordinatorLayout)
  * [issues: Handling Scrolls with CoordinatorLayout #80](https://github.com/codepath/android_guides/issues/80)
 * match_parent 인 부모와 wrap_content 이 child 구조에서 height 가 화면사이즈를 넘어가지 않는 문제
- - measureChild()/measureChildWithMargin 을 오버라이드해서 height spec 을 UNSPECIFIED 로 지정해주어야 한다.
- - http://stackoverflow.com/questions/16022841/when-will-measurespec-unspecified-and-measurespec-at-most-be-applied
+  - measureChild()/measureChildWithMargin 을 오버라이드해서 height spec 을 UNSPECIFIED 로 지정해주어야 한다.
+  - http://stackoverflow.com/questions/16022841/when-will-measurespec-unspecified-and-measurespec-at-most-be-applied
 
 #### 라이브러리 configuration 설정하기
 - https://github.com/googlesamples/android-ndk/wiki#how-to-trace-code-in-native-lib
